@@ -62,6 +62,10 @@ app.put('/api/todos/:id', (req, res) => {
   res.json(todos[idx]);
 });
 
+app.get('/', (req, res) => {
+  res.sendFile(path.join(__dirname, 'index.html'));
+});
+
 app.listen(PORT, () => {
   console.log(`Server listening on http://localhost:${PORT}`);
 });
